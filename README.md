@@ -23,7 +23,7 @@ FeatInsight provides multiple ways for deployment. For more details, please refe
 
 ### Docker
 
-Prepare configuration file and name it as `application.yml`.
+Prepare a configuration file and name it as `application.yml`.
 
 ```
 server:
@@ -60,7 +60,7 @@ java -jar ./featinsight-0.1.0-SNAPSHOT.jar
 
 ## Usage
 
-FeatInsight service can be accessed using any web browser at http://127.0.0.1:8888/.
+The FeatInsight service can be accessed using any web browser at http://127.0.0.1:8888/.
 
 The general usage process is as follows:
 1. Importing Data: Create databases, create data tables, import online data, and import offline data using SQL commands or frontend forms.

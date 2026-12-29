@@ -106,7 +106,7 @@ export default {
         columnDataList: []
       },
 
-      // For exmaples: ["name", "name,age"]
+      // For example: ["name", "name,age"]
       allIndexColumnNamesList: [],
       mainTableColumns: [],
       formInputColumns: [],
