@@ -314,7 +314,7 @@ FROM
             SELECT ACOS(1);
             SELECT add(1, 2);
             SELECT avg(value) OVER w;
-            SELECT avg_cate(value, catagory) OVER w;
+            SELECT avg_cate(value, category) OVER w;
             SELECT avg_cate_where(value, condition, category) OVER w;
             `,
           },

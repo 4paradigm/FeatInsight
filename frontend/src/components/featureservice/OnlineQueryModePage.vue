@@ -110,7 +110,7 @@
           columnDataList: []
         },
 
-        // For exmaples: ["name", "name,age"]
+        // For example: ["name", "name,age"]
         allIndexColumnNamesList: [],
         mainTableColumns: [],
         formInputColumns: [],
@@ -248,7 +248,7 @@
           } else {
             notification["error"]({
               message: this.$t('Execute Fail'),
-              description: "Get unsupport type: " + type
+              description: "Get unsupported type: " + type
             });
           }
 

@@ -294,7 +294,7 @@ export default {
           } else {
             notification["error"]({
               message: this.$t('Execute Fail'),
-              description: "Get unsupport type: " + type
+              description: "Get unsupported type: " + type
             });
           }
 
